@@ -4,7 +4,6 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.io.Writer;
 import java.nio.charset.StandardCharsets;
-import java.util.stream.Stream;
 
 import org.springframework.http.HttpEntity;
 import org.springframework.stereotype.Controller;
