@@ -3,6 +3,14 @@
   "configurations": [
     {
       "type": "java",
+      "name": "ItemServiceApplication",
+      "request": "launch",
+      "mainClass": "sxunxin.itemservice.ItemServiceApplication",
+      "projectName": "item-service",
+      "cwd": "${workspaceFolder}/item-service"
+    },
+    {
+      "type": "java",
       "name": "SpringmvcApplication",
       "request": "launch",
       "mainClass": "sxunxin.springmvc.SpringmvcApplication",
