@@ -11,6 +11,7 @@ import lombok.RequiredArgsConstructor;
 import sxunxin.itemservice.domain.item.Item;
 import sxunxin.itemservice.domain.item.ItemRepository;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 
 @Controller 
 @RequestMapping("/basic/items")
@@ -24,6 +25,13 @@ public class BasicItemController {
         List<Item> items = itemRepository.findAll();
         model.addAttribute("items", items);
         return "basic/items";
+    }
+
+    @GetMapping("/{itemId}")
+    public String item(@PathVariable Long itemId, Model model) {
+        Item item = itemRepository.findById(itemId);
+        model.addAttribute("item", item);
+        return "basic/item";
     }
     
     /**
